@@ -382,7 +382,7 @@
           "parameters": {}
         }
       },
-      "name": "Ninfeo",
+      "name": "Scaenae Frons",
       "order": 8.599486645057333,
       "shadow": {
         "castShadow": true
@@ -413,22 +413,22 @@
           "id": "a2c75775-5a0f-44d7-910c-c111bc850bf6",
           "name": "position-animation",
           "parameters": {
-            "fromY": -6,
+            "fromY": -26,
             "loop": false,
             "easeOut": true,
-            "easingFunction": "Quadratic",
-            "duration": 5000,
+            "easingFunction": "Cubic",
+            "duration": 7000,
             "toY": 0,
-            "easeIn": false
+            "easeIn": true
           }
         }
       },
-      "name": "Ninfeo",
+      "name": "Sfondo",
       "order": 1.1209803013844988,
       "gltfModel": {
         "src": {
           "type": "asset",
-          "asset": "assets/ninfeo_sessa_senza_statua.glb"
+          "asset": "assets/TA_sfondo.glb"
         },
         "animationClip": "",
         "loop": true
@@ -521,22 +521,22 @@
           "id": "a2c75775-5a0f-44d7-910c-c111bc850bf6",
           "name": "position-animation",
           "parameters": {
-            "fromY": -6,
+            "fromY": -30,
             "loop": false,
             "easeOut": true,
-            "easingFunction": "Quadratic",
-            "duration": 7000,
+            "easingFunction": "Cubic",
+            "duration": 12000,
             "toY": 0,
-            "easeIn": false
+            "easeIn": true
           }
         }
       },
-      "name": "Statua Nilo",
+      "name": "StatuaColossale",
       "order": 2.754492913017452,
       "gltfModel": {
         "src": {
           "type": "asset",
-          "asset": "assets/statua1.glb"
+          "asset": "assets/TA_colossale.glb"
         },
         "animationClip": "",
         "loop": true
@@ -569,70 +569,22 @@
           "id": "a2c75775-5a0f-44d7-910c-c111bc850bf6",
           "name": "position-animation",
           "parameters": {
-            "fromY": -6,
+            "fromY": -30,
             "loop": false,
             "easeOut": true,
-            "easingFunction": "Quadratic",
-            "duration": 6000,
+            "easingFunction": "Cubic",
+            "duration": 9000,
             "toY": 0,
-            "easeIn": false
+            "easeIn": true
           }
         }
       },
-      "name": "Statua 2",
+      "name": "Capitello",
       "order": 2.993570656927483,
       "gltfModel": {
         "src": {
           "type": "asset",
-          "asset": "assets/statua2.glb"
-        },
-        "animationClip": "",
-        "loop": true
-      },
-      "shadow": {
-        "castShadow": true
-      }
-    },
-    "1530abe3-bb82-4511-8080-94ffeade745c": {
-      "id": "1530abe3-bb82-4511-8080-94ffeade745c",
-      "position": [
-        0,
-        0,
-        0
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "parentId": "1d030da3-9e4b-4e85-a1fd-11b326d96840",
-      "components": {
-        "a2c75775-5a0f-44d7-910c-c111bc850bf6": {
-          "id": "a2c75775-5a0f-44d7-910c-c111bc850bf6",
-          "name": "position-animation",
-          "parameters": {
-            "fromY": -6,
-            "loop": false,
-            "easeOut": true,
-            "easingFunction": "Quadratic",
-            "duration": 6000,
-            "toY": 0,
-            "easeIn": false
-          }
-        }
-      },
-      "name": "Statua 3",
-      "order": 3.3002137105944858,
-      "gltfModel": {
-        "src": {
-          "type": "asset",
-          "asset": "assets/statua3.glb"
+          "asset": "assets/TA_capitello.glb"
         },
         "animationClip": "",
         "loop": true
@@ -888,9 +840,9 @@
     "0cb5785b-0eaa-42ff-b7da-8ab2cfb3ce9d": {
       "id": "0cb5785b-0eaa-42ff-b7da-8ab2cfb3ce9d",
       "position": [
-        -0.26077567297684423,
-        2.168889793576198,
-        -2.58221448919669
+        -0.17290479526196156,
+        16.31330519042957,
+        0.5667729520172768
       ],
       "rotation": [
         0,
@@ -911,17 +863,18 @@
           "id": "e2ac7c74-8c05-4948-b611-3fa40e5e4012",
           "name": "info-3d-tag",
           "parameters": {
-            "infoText": "Rappresentazione del fiume Nilo",
-            "url": "https://skfb.ly/pLvrG"
+            "infoText": "Statua Colossale",
+            "url": "https://skfb.ly/pLztr"
           }
         }
       },
       "ui": {
+        "text": "i",
         "borderColor": "#636e87",
-        "borderWidth": 4,
+        "borderWidth": 8,
         "type": "3d",
-        "width": 53,
-        "height": 53,
+        "width": 127,
+        "height": 126,
         "background": "#ffffff",
         "borderRadius": 10,
         "flexDirection": "row",
@@ -929,142 +882,24 @@
         "padding": "10",
         "gap": "6",
         "alignItems": "center",
-        "justifyContent": "center"
+        "justifyContent": "center",
+        "font": {
+          "type": "font",
+          "font": "Futura"
+        },
+        "color": "#636e87",
+        "verticalTextAlign": "center",
+        "fontSize": 120
       },
-      "name": "ButtonNilo",
+      "name": "ButtonStatuaColossale",
       "order": 1.1794941549229436
-    },
-    "d701cd5b-1ae8-46c4-99e8-785c633cac7d": {
-      "id": "d701cd5b-1ae8-46c4-99e8-785c633cac7d",
-      "position": [
-        0,
-        0,
-        0
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "geometry": null,
-      "material": null,
-      "parentId": "0cb5785b-0eaa-42ff-b7da-8ab2cfb3ce9d",
-      "components": {},
-      "name": "Text",
-      "ui": {
-        "width": 36,
-        "height": 33,
-        "text": "i",
-        "color": "#636e87",
-        "fontSize": 44,
-        "textAlign": "center",
-        "verticalTextAlign": "center",
-        "font": {
-          "type": "font",
-          "font": "Futura"
-        }
-      },
-      "order": 1.2355961748945437
-    },
-    "53db8dfe-59dd-43cc-9ca3-dbb46066e6d6": {
-      "id": "53db8dfe-59dd-43cc-9ca3-dbb46066e6d6",
-      "position": [
-        -3.3174172038631835,
-        2.5307259510287,
-        -2.58221448919669
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "geometry": null,
-      "material": null,
-      "components": {
-        "e2ac7c74-8c05-4948-b611-3fa40e5e4012": {
-          "id": "e2ac7c74-8c05-4948-b611-3fa40e5e4012",
-          "name": "info-3d-tag",
-          "parameters": {
-            "infoText": "Statua di figura maschile",
-            "url": "https://skfb.ly/pL9Xo"
-          }
-        }
-      },
-      "ui": {
-        "borderColor": "#636e87",
-        "borderWidth": 4,
-        "type": "3d",
-        "width": 53,
-        "height": 53,
-        "background": "#ffffff",
-        "borderRadius": 10,
-        "flexDirection": "row",
-        "backgroundOpacity": 1,
-        "padding": "10",
-        "gap": "6",
-        "alignItems": "center",
-        "justifyContent": "center"
-      },
-      "name": "ButtonPanneggioSX",
-      "order": 2.2593983721016024,
-      "parentId": "538e3a18-0f51-4a2f-a8a3-ac040f09ce05"
-    },
-    "fe09fec9-177b-4305-b82d-03d6805f162e": {
-      "id": "fe09fec9-177b-4305-b82d-03d6805f162e",
-      "position": [
-        0,
-        0,
-        0
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "geometry": null,
-      "material": null,
-      "parentId": "53db8dfe-59dd-43cc-9ca3-dbb46066e6d6",
-      "components": {},
-      "name": "Text",
-      "ui": {
-        "width": 36,
-        "height": 33,
-        "text": "i",
-        "color": "#636e87",
-        "fontSize": 44,
-        "textAlign": "center",
-        "verticalTextAlign": "center",
-        "font": {
-          "type": "font",
-          "font": "Futura"
-        }
-      },
-      "order": 1
     },
     "bd051e55-6964-45e6-bf25-4b9c0b6f1e07": {
       "id": "bd051e55-6964-45e6-bf25-4b9c0b6f1e07",
       "position": [
-        2.8334700909997452,
-        2.4533798065290684,
-        -2.58221448919669
+        -5.630409377659788,
+        9.214161154046936,
+        0.6574988315451717
       ],
       "rotation": [
         0,
@@ -1084,17 +919,18 @@
           "id": "e2ac7c74-8c05-4948-b611-3fa40e5e4012",
           "name": "info-3d-tag",
           "parameters": {
-            "infoText": "Frammento di statua",
-            "url": ""
+            "infoText": "Capitello del primo ordine centrale",
+            "url": "https://skfb.ly/pLzty"
           }
         }
       },
       "ui": {
+        "text": "i",
         "borderColor": "#636e87",
-        "borderWidth": 4,
+        "borderWidth": 8,
         "type": "3d",
-        "width": 53,
-        "height": 53,
+        "width": 125,
+        "height": 126,
         "background": "#ffffff",
         "borderRadius": 10,
         "flexDirection": "row",
@@ -1102,49 +938,18 @@
         "padding": "10",
         "gap": "6",
         "alignItems": "center",
-        "justifyContent": "center"
-      },
-      "name": "ButtonPanneggioDX",
-      "order": 1.9082325121766062,
-      "parentId": "538e3a18-0f51-4a2f-a8a3-ac040f09ce05"
-    },
-    "ea943c04-7217-417a-b615-aa3d7ec7410f": {
-      "id": "ea943c04-7217-417a-b615-aa3d7ec7410f",
-      "position": [
-        0,
-        0,
-        0
-      ],
-      "rotation": [
-        0,
-        0,
-        0,
-        1
-      ],
-      "scale": [
-        1,
-        1,
-        1
-      ],
-      "geometry": null,
-      "material": null,
-      "parentId": "bd051e55-6964-45e6-bf25-4b9c0b6f1e07",
-      "components": {},
-      "name": "Text",
-      "ui": {
-        "width": 36,
-        "height": 33,
-        "text": "i",
+        "justifyContent": "center",
         "color": "#636e87",
-        "fontSize": 44,
-        "textAlign": "center",
-        "verticalTextAlign": "center",
         "font": {
           "type": "font",
           "font": "Futura"
-        }
+        },
+        "verticalTextAlign": "center",
+        "fontSize": 120
       },
-      "order": 1
+      "name": "ButtonCapitello",
+      "order": 1.9082325121766062,
+      "parentId": "538e3a18-0f51-4a2f-a8a3-ac040f09ce05"
     },
     "4108a286-94e3-49af-a906-46803a1bbff2": {
       "id": "4108a286-94e3-49af-a906-46803a1bbff2",

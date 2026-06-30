@@ -17,7 +17,7 @@ ecs.registerComponent({
       .onEvent(ecs.input.UI_CLICK, 'resetting')
       
     defineState('resetting')
-      .wait(1000, 'nothing-placed')
+      .wait(2000, 'nothing-placed')
       .onEnter(() => {
       // Reset placement counters when resetting begins
       resetPlacementCounts()
@@ -25,13 +25,13 @@ ecs.registerComponent({
         logoQuery(world).forEach(e => {
           world.transform.getLocalPosition(e, tempVector)
           ecs.PositionAnimation.set(world, e, {
-            duration: 1000,
+            duration: 2000,
             loop: false,
             fromX: tempVector.x,
             fromY: tempVector.y,
             fromZ: tempVector.z,
             toX: tempVector.x,
-            toY: -4,
+            toY: -25.0,
             toZ: tempVector.z,
             easeIn: true,
             easingFunction: 'Quadratic'
