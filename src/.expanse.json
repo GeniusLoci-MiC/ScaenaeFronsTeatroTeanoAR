@@ -172,7 +172,7 @@
         }
       },
       "ui": {
-        "text": "Tocca lo schermo per posizionare l'oggetto",
+        "text": "tocca lo schermo per visualizzare la ricostruzione dello scaenae frons",
         "width": "100%",
         "height": 71,
         "type": "overlay",
@@ -218,7 +218,7 @@
         }
       },
       "ui": {
-        "text": "Tocca lo schermo per posizionare l'oggetto",
+        "text": "tocca lo schermo per visualizzare la ricostruzione dello scaenae frons",
         "width": "100%",
         "height": 72,
         "type": "overlay",
